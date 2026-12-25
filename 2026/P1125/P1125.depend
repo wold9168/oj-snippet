@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1798223194 source:/home/wold9168/Documents/_WIP/_code/oj-snippet/2026/P1125/main.cpp
+	<iostream>
+	<cmath>
+	<string>
+	<cstring>
+
